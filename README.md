@@ -5,7 +5,7 @@
 **BCA Student (Semester 4) · APJ Abdul Kalam Technological University (KTU)**  
 *Exploring Python, Exploratory Data Analysis, and Software Development*
 
-[![GitHub](https://img.shields.io/badge/GitHub-ajaybca25--code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ajaybca25-code)
+[![GitHub](https://img.shields.io/badge/GitHub-052025BCA-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/052025BCA)
 [![University](https://img.shields.io/badge/University-KTU-0A66C2?style=for-the-badge)](https://ktu.edu.in/)
 [![Program](https://img.shields.io/badge/Program-BCA%20Sem%204-2EA44F?style=for-the-badge)](#about-me)
 
@@ -46,13 +46,13 @@
 
 | Repository | Description | Focus |
 | :--- | :--- | :--- |
-| **[EDAP](https://github.com/ajaybca25-code/EDAP)** | KTU Semester 4 Lab (`BCPCL407`) — A4 Study Notes, EDA Experiments, Notebooks & Capstone Case Study | Python · EDA · Visualization |
+| **[EDAP](https://github.com/052025BCA/EDAP)** | KTU Semester 4 Lab (`BCPCL407`) — A4 Study Notes, EDA Experiments, Notebooks & Capstone Case Study | Python · EDA · Visualization |
 
 ---
 
 ### Current Goals
 
-- [x] Set up GitHub workflow & publish foundational A4 notes (GitHub, Python, Colab, NumPy, Matplotlib)
+- [x] Set up GitHub workflow & publish foundational A4 notes (GitHub, Python, Colab, NumPy, Matplotlib, Seaborn, Pandas)
 - [ ] Complete all 12 `BCPCL407` Exploratory Data Analysis lab experiments
 - [ ] Build a full real-world EDA Capstone Project (10,000+ rows dataset)
 
